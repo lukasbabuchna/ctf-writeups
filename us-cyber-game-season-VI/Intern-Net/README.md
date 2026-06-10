@@ -4,7 +4,7 @@ It's a simple announcement website used by interns. Right after logging in, we c
 <img width="1856" height="963" alt="image" src="https://github.com/user-attachments/assets/e522a998-905c-44a4-a13b-98f7c3f285ad" />
 
 # Solution
-- We can find the login.js file at the /login endpoint
+- We can find the login.js file at the /login endpoint:
 ```js
 document.addEventListener('DOMContentLoaded', function () {
     const form      = document.getElementById('login-form');
